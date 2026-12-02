@@ -8,7 +8,7 @@ Both consoles run in a web browser with no plug-in or installation. For step-by-
 
 As well as meeting WCAG 2.2 Level AA, both consoles:
 
-- Let you choose English or Japanese for every page.
+- Let you choose English, Dutch, French, German, or Japanese for every page.
 - Stop animation when the Windows **Animation effects** setting is off.
 - Let you sign in without biometrics. A passkey can use a PIN or a security key, and the SVX Portal also accepts a password.
 
