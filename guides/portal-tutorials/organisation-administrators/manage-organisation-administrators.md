@@ -1,59 +1,45 @@
-> **Note**
-> Only Tenant Administrators with the required security rights are able to manage Organisations and associated Organisation Administrators. To gain access to an Organisation and its functions, you will need to acquire the associated Passphrase. For more information, see the [Onboarding and Organisation Setup](../organisation-administrators/onboarding-and-organisation-setup.md) tutorial.
+# Manage Organisation Administrators
 
-## Add an Organisation Administrator to an Organisation
+Select **Manage Organization** › **Administrators**. The page has three tabs: **Current Administrators**, **Pending Administrators**, and **Removed Administrators**. Each row's ⋯ menu holds the actions for that person.
 
-Organisation Administrators can invite other Organisation Administrators to join their Organisation. To do this, navigate to _Manage Organisation_ on the left-side menu of the SVX Portal, and select _Administrators_. Select the _Add new administrator_ button. You will be presented with a form where you will need to enter the details of the new administrator:
-* First name
-* Surname
-* Email address
+## Add an Organisation Administrator
 
-You will also have the option to include a message that will be delivered to the administrator via the automatically generated invitation email.
+> 🎬 **Video OA-03 · Add an Organisation Administrator.** Coming soon.
 
-Once all required fields are complete select the _Add_ button and the Organisation Administrator will appear in the list of _Pending Administrators_.
+1. Select **Add Administrator**.
+2. Enter the person's given name, family name, and email address.
+3. Optional: add a message for the invitation email.
+4. Select **Add**.
 
-> **Note**
-> Once the invited administrator accepts the invitation to join the SVX Portal they will appear in the _Current Administrators_ list.
+The person appears in **Pending Administrators** until they accept.
 
-<div align="center">
-  <img src="/.gitbook/assets/OA_03_Add_new_OA.gif" alt="How to add an Organisation Administrator tutorial video." width="80%">
-</div>
+## Resend an invitation
 
-## Resend an invitation to join an Organisation
+> 🎬 **Video OA-04 · Resend an invitation to join the Organisation.** Coming soon.
 
-Organisation Administrators are able to resend invitations to other invited Organisation Administrators. To resend an invitation, navigate to _Manage Organisation_ on the left-side menu of the SVX Portal, and select _Administrators_. Select the _Pending Administrators_ tab and locate the administrator in the list. Select the horizontal ellipsis icon ⋯ alongside the administrator’s name to reveal menu options. Select _Resend invitation_ and the onboarding email will automatically be resent to the designated recipient.
+1. Select **Pending Administrators**.
+2. Open the person's ⋯ menu and select **Resend invitation**.
 
-<div align="center">
-  <img src="/.gitbook/assets/OA_04_Resend_invitation_to_join_Organisation.gif" alt="How to resend an invitation to join an Organisation tutorial video." width="80%">
-</div>
+## View an Organisation Administrator's details
 
-## View an Organisation Administrator’s details
+> 🎬 **Video OA-05 · View an Organisation Administrator's details.** Coming soon.
 
-To view the details of an Organisation Administrator, navigate to _Manage Organisation_ on the left-side menu of the SVX Portal, and select _Administrators_. Locate the administrator in one of the navigation tabs. Select the horizontal ellipsis icon ⋯ alongside the administrator’s name to reveal menu options. Select _View_. You will be presented with the following information:
-* Administrator ID
-* Given name
-* Family name
-* Email
+1. Find the person in any tab.
+2. Open their ⋯ menu and select **View**.
 
-<div align="center">
-  <img src="/.gitbook/assets/OA_05_View_OAs_details.gif" alt="How to view an Organisation Administrator's detials tutorial video." width="80%">
-</div>
+## Remove an Organisation Administrator
 
-## Remove an Organisation Administrator from an Organisation
+> 🎬 **Video OA-06 · Remove an Organisation Administrator.** Coming soon.
 
-To remove an Organisation Administrator from an Organisation, navigate to _Manage Organisation_ on the left-side menu of the SVX Portal, and select _Administrators_. Locate the administrator in either the _Current Administrators_ or _Pending Administrators_ tabs. Select the horizontal ellipsis icon ⋯ alongside the administrator's name to reveal menu options. Select _Remove_ and confirm the removal of the administrator via the modal window. The administrator will be removed from the Tenant, and their name will be moved to the _Removed Administrators_ tab.
+1. Open the person's ⋯ menu and select **Remove**.
+2. Confirm.
 
-> **Note**
-> _Removing an Organisation Administrator:_ Once removed from an Organisation, the administrator will no longer be able to access the Organisation or its functions. Note that administrators can be reinstated if required.
+They lose access to the organisation and move to **Removed Administrators**.
 
-<div align="center">
-  <img src="/.gitbook/assets/OA_06_Remove_an_OA.gif" alt="How to remove an Organisation Administrator from an Organisation tutorial video." width="80%">
-</div>
+## Reinstate an Organisation Administrator
 
-## Reinstate an Organisation Administrator to an Organisation
+> 🎬 **Video OA-07 · Reinstate an Organisation Administrator.** Coming soon.
 
-To reinstate an Organisation Administrator to an Organisation, navigate to _Manage Organisation_ on the left-side menu of the SVX Portal, and select _Administrators_. Locate the administrator in either the _Current Administrators_ or _Pending Administrators_ tabs. Select the horizontal ellipsis icon ⋯ alongside the administrator's name to reveal menu options. Select _Reinstate_ and confirm the reinstating of the administrator via the modal window. The administrator will be reinstated in the Organisation, and their name will be moved to the _Current Administrators_ tab.
-
-<div align="center">
-  <img src="/.gitbook/assets/OA_07_Reinstate_an_OA.gif" alt="How to reinstate an Organisation Administrator to an Organisation tutorial video." width="80%">
-</div>
+1. Select **Removed Administrators**.
+2. Open the person's ⋯ menu and select **Reinstate**.
+3. Confirm.
