@@ -1,14 +1,24 @@
 # Manage Organisation Administrators
 
-Select **Manage Organization** (the gear icon) in the left rail, then **Administrators**. The sub-menu splits administrators into **Current**, **Pending**, and **Removed**. Each row's ⋯ menu holds the actions for that person.
+Every Organisation Administrator can invite and manage the others. Keep the list to the people who need to look after the organisation, and remove people when they no longer do.
+
+Select **Manage Organization** (the gear icon) in the left rail, then **Administrators**. The sub-menu splits administrators into three lists, with a count beside each:
+
+- **Current**: people who have accepted their invitation and can sign in.
+- **Pending**: people who have been invited but have not accepted yet.
+- **Removed**: people whose access has been taken away. You can reinstate them.
+
+Each row's ⋯ menu holds the actions for that person.
 
 ## Add an Organisation Administrator
 
 > 🎬 **Video OA-03 · Add an Organisation Administrator.** Coming soon.
 
+Adding someone sends them an invitation email from _SVX Support_. They cannot do anything in the organisation until they accept it. See [Onboard to an Organisation](onboarding-and-organisation-setup.md) for what they see.
+
 1. Select **Add Administrator**.
-2. Enter the person's **Given name**, **Family name**, and **Email address**.
-3. Optional: add a message for the invitation email in **Include a message**.
+2. Enter the person's **Given name**, **Family name**, and **Email address**. Use the email address they will sign in with.
+3. Optional: add a personal note in **Include a message**. It appears in the invitation email.
 4. Select **Send invitation**.
 
 The person appears in **Pending** until they accept, then moves to **Current**.
@@ -17,14 +27,18 @@ The person appears in **Pending** until they accept, then moves to **Current**.
 
 > 🎬 **Video OA-04 · Resend an invitation to join the Organisation.** Coming soon.
 
+Resend the invitation if the person cannot find the email, for example because it went to a spam folder.
+
 1. Select **Pending**.
 2. Open the person's ⋯ menu and select **Resend invitation**.
 
-To withdraw the invitation instead, select **Cancel and remove invitation**.
+If you invited the wrong person or entered the wrong email address, select **Cancel and remove invitation** instead, then invite them again with the right details.
 
 ## View an Organisation Administrator's details
 
 > 🎬 **Video OA-05 · View an Organisation Administrator's details.** Coming soon.
+
+The details show the person's name, email address, and administrator ID. The administrator ID is useful when you contact the SVX Helpdesk about someone's account.
 
 1. Find the person under **Current**, **Pending**, or **Removed**.
 2. Open their ⋯ menu and select **View**.
@@ -33,17 +47,21 @@ To withdraw the invitation instead, select **Cancel and remove invitation**.
 
 > 🎬 **Video OA-06 · Remove an Organisation Administrator.** Coming soon.
 
+Remove someone when they no longer need access, for example when they change roles or leave. Removing takes away their access to this organisation only. It does not delete their SVX account or affect other organisations they belong to.
+
 1. Under **Current**, open the person's ⋯ menu and select **Remove**.
 2. Select **Remove** to confirm.
 
-They lose access to the organisation and move to **Removed**.
+They move to **Removed**.
 
 ## Reinstate an Organisation Administrator
 
 > 🎬 **Video OA-07 · Reinstate an Organisation Administrator.** Coming soon.
 
+Reinstating gives a removed administrator the same access they had before.
+
 1. Select **Removed**.
 2. Open the person's ⋯ menu and select **Reinstate**.
 3. Select **Reinstate** to confirm.
 
-Their access is restored, and they get an email to rejoin the Portal.
+They get an email to rejoin the Portal, and they move back to **Current**.

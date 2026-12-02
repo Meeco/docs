@@ -1,6 +1,6 @@
 # Manage Tenancy
 
-Select **Tenancy** (the gear icon) in the left rail. The sub-menu has two parts:
+The tenancy's settings identify it in the Portal. Select **Tenancy** (the gear icon) in the left rail. The sub-menu has two parts:
 
 - **Administrators.** See [Manage Tenant Administrators](manage-tenant-administrators.md).
 - **Tenant settings.** The tenant name, tenant ID, and logo.
@@ -12,4 +12,4 @@ Select **Tenancy** (the gear icon) in the left rail. The sub-menu has two parts:
 3. Change the **Tenant name**, or drop a new file on the **Logo** box.
 4. Select **Save**.
 
-The tenant ID cannot be changed. Select the copy icon beside it to copy it.
+The tenant ID cannot be changed. SVX creates it with the tenancy, and other systems use it to refer to your tenancy. Select the copy icon beside it to copy it, for example when a developer or the SVX Helpdesk asks for it.
