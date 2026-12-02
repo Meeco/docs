@@ -25,8 +25,9 @@ To log out, open the menu at the top right and select **Log out**.
 | Section | What you do there |
 | --- | --- |
 | **Dashboard** | See recent verification activity. |
-| **Credentials** | Install ready-made credentials from the **Catalog** ([Quick Setup](quick-setup.md)). Build **Credential Schemas** and **Credential Templates**, and see what you issued in **View Credentials** ([Issuance](issuance.md)). Build **Verification Templates**, and see **Verification Requests** and results ([Verification](verification.md)). |
-| **Administration** | Manage **Accounts**, **API Keys**, **Keys**, **Certificates**, and **Settings**. See [Administration](administration.md). |
+| **SVX Verify** | Set up the hosted identity verification flow. Shown only when SVX Verify is turned on. See [SVX Verify](../svx-verify/README.md). |
+| **Credentials** | Install ready-made credentials from the **Catalog** ([Quick Setup](quick-setup.md)). Build **Credential Schemas** and **Credential Templates**, and see what you issued in **View Credentials** ([Issuance](../issuance/README.md)). Build **Verification Templates**, and see **Verification Requests** and results ([Verification](../verification/README.md)). |
+| **Administration** | Manage **Accounts**, **API Keys**, **Keys**, **Certificates**, and **Settings**. See [Administration](../administration/README.md). |
 | **Test** | Try issuance and verification with a wallet app. Shown only when test endpoints are turned on. See [Quick Setup](quick-setup.md). |
 | **Devtools** | Open these docs, the API reference, or the SVX Helpdesk. |
 

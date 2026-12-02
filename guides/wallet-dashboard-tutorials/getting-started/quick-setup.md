@@ -8,7 +8,7 @@ The catalog holds ready-made standard credentials, such as age verification, an 
 
 1. Select **Credentials** › **Catalog**.
 2. Select a credential, for example **Age Verification**.
-3. Choose a **Format** if offered. **IETF SD-JWT VC** works with no extra setup. **ISO mdoc** needs a certificate first. See [Manage certificates](administration.md#manage-certificates).
+3. Choose a **Format** if offered. **IETF SD-JWT VC** works with no extra setup. **ISO mdoc** needs a certificate first. See [Import a certificate](../administration/keys-and-certificates.md#import-a-certificate).
 4. Under **Install for**, select **Issuance**, **Verification**, or both.
 5. If you chose **Verification**, pick one or more **Verification templates**, for example **Age over 18**.
 6. Select **Install**.
@@ -36,4 +36,4 @@ You need a wallet app that supports OpenID4VCI and OpenID4VP. The **Test** secti
 3. Select **Create verification request**.
 4. Scan the QR code with the wallet app and share the credential.
 
-See the result under **Credentials** › **Verification Requests**. See [Verification](verification.md#view-verification-requests-and-results).
+See the result under **Credentials** › **Verification Requests**. See [Verification Requests](../verification/verification-requests.md#view-a-request-and-its-result).
