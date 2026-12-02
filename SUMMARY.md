@@ -36,14 +36,12 @@
     * [Manage Account](guides/portal-tutorials/organisation-administrators/manage-account.md)
     * [Manage Organisation Administrators](guides/portal-tutorials/organisation-administrators/manage-organisation-administrators.md)
     * [Applications](guides/portal-tutorials/organisation-administrators/applications.md)
-* [Wallet Tutorials](guides/wallet-tutorials/README.md)
-  * [Wallet Set Up](guides/wallet-tutorials/wallet-set-up.md)
-  * [Provider Registration](guides/wallet-tutorials/provider-registration.md)
-  * [Organisation Configuration](guides/wallet-tutorials/organisation-configuration.md)
-  * [Credentials](guides/wallet-tutorials/credentials.md)
-  * [Requests](guides/wallet-tutorials/requests.md)
-  * [Security](guides/wallet-tutorials/security.md)
-  * [Wallet Recovery](guides/wallet-tutorials/wallet-recovery.md)
+* [Wallet Dashboard Tutorials](guides/wallet-dashboard-tutorials/README.md)
+  * [Sign In and Navigation](guides/wallet-dashboard-tutorials/sign-in-and-navigation.md)
+  * [Quick Setup](guides/wallet-dashboard-tutorials/quick-setup.md)
+  * [Issuance](guides/wallet-dashboard-tutorials/issuance.md)
+  * [Verification](guides/wallet-dashboard-tutorials/verification.md)
+  * [Administration](guides/wallet-dashboard-tutorials/administration.md)
 
 ## Concepts
 
