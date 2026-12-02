@@ -6,11 +6,13 @@ Select your initials at the bottom of the left rail, then **Manage Account**. It
 
 ## Edit your profile
 
-> 🎬 **Video TA-28 · View and edit your profile.** Coming soon.
+<p align="center">
+<img src="/.gitbook/assets/TA_28_Manage_Account_Profile.gif" alt="Video: view and edit your profile." width="80%">
+</p>
 
-Your profile holds the name other administrators see, for example in administrator lists and invitation emails.
+Your profile shows your name, email address, and user ID, and under **Membership**, the tenancy you belong to and when you were added. Your name is what other administrators see, for example in administrator lists and invitation emails.
 
-1. On **Profile**, select **Edit**.
+1. On **Profile**, select **Edit profile**.
 2. Change your **Given name** or **Family name**.
 3. Select **Save**.
 
@@ -18,13 +20,16 @@ Your email address and user ID cannot be changed. Your email address is how you 
 
 ## Change your password
 
-> 🎬 **Video TA-29 · Change your password.** Coming soon.
+<p align="center">
+<img src="/.gitbook/assets/TA_29_Manage_Account_Security.gif" alt="Video: change your password." width="80%">
+</p>
 
 1. Select **Security**.
-2. Enter your current password, then your new password twice.
-3. Select **Save**.
+2. Enter your **Current password**.
+3. Enter a **New password**, and enter it again in **Confirm new password**.
+4. Select **Save**.
 
-New passwords need at least 8 characters, an uppercase letter, a number, and a symbol.
+New passwords need at least 12 characters, an uppercase letter, a number, and a symbol. A checklist under the fields ticks off each rule as you type, and **Save** turns on once they are all met.
 
 ## Set your preferences
 

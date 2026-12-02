@@ -10,10 +10,10 @@ You have one SVX account, tied to your email address, no matter how many organis
 
 Your first invitation includes a registration link and a temporary password. You use the temporary password once, to set your own.
 
-1. Open the invitation email and select the registration link.
-2. Enter the temporary password from the email.
-3. Set a new password. It needs at least 8 characters, an uppercase letter, a number, and a symbol.
-4. Accept the Privacy Policy and Terms and Conditions, then select **Next**.
+1. Open the invitation email and select **portal registration**.
+2. Enter the **Temporary Password** from the email.
+3. Enter a new **Password**, and enter it again in **Confirm password**. It needs at least 12 characters, an uppercase letter, a number, and a symbol.
+4. Select **I accept the Privacy Policy and Terms and conditions**, then select **Next**.
 
 The organisation's dashboard opens.
 
@@ -23,8 +23,8 @@ The organisation's dashboard opens.
 
 If you already have an SVX account, the email names the organisation you have been invited to and asks you to sign in with your existing details. The new organisation is added to the ones you can already reach.
 
-1. Open the invitation email and select **Portal Login**.
-2. Sign in with your email address and existing password.
+1. Open the invitation email and select **portal login**.
+2. Enter your email address in **Username**, enter your **Password**, and select **Log in**.
 3. Select the organisation to open its dashboard.
 
-Forgot your password? Select **Forgotten Password?** on the sign-in screen.
+Forgot your password? Select **Forgotten password?** on the sign-in screen.

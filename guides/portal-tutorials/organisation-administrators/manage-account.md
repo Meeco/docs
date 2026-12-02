@@ -10,7 +10,7 @@ Select your initials at the bottom of the left rail, then **Manage Account**. It
 
 Your profile holds the name other administrators see, for example in administrator lists and invitation emails.
 
-1. On **Profile**, select **Edit**.
+1. On **Profile**, select **Edit profile**.
 2. Change your **Given name** or **Family name**.
 3. Select **Save**.
 
@@ -21,10 +21,11 @@ Your email address and user ID cannot be changed. Your email address is how you 
 > 🎬 **Video OA-38 · Change your password.** Coming soon.
 
 1. Select **Security**.
-2. Enter your current password, then your new password twice.
-3. Select **Save**.
+2. Enter your **Current password**.
+3. Enter a **New password**, and enter it again in **Confirm new password**.
+4. Select **Save**.
 
-New passwords need at least 8 characters, an uppercase letter, a number, and a symbol.
+New passwords need at least 12 characters, an uppercase letter, a number, and a symbol. A checklist under the fields ticks off each rule as you type, and **Save** turns on once they are all met.
 
 ## Set your preferences
 

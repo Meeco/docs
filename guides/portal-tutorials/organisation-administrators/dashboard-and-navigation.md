@@ -29,7 +29,8 @@ The **Organization view** label at the top right shows that you are working insi
 If you administer more than one organisation or tenancy, you work in one at a time. Switching changes which one the Portal shows.
 
 1. Select your initials at the bottom of the left rail.
-2. Select the switch option, then the organisation or tenancy you want.
+2. Select **Switch Tenant or Organisation**.
+3. Select **Tenants** or **Organizations** in the left rail, then select the one you want from the list.
 
 ## Log out
 
@@ -37,3 +38,6 @@ If you administer more than one organisation or tenancy, you work in one at a ti
 
 1. Select your initials at the bottom of the left rail.
 2. Select **Logout**.
+3. Select **Yes, log me out**. To stay signed in, select **No, keep me logged in**.
+
+The sign-in screen opens.
