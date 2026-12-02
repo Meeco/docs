@@ -1,6 +1,6 @@
 # Manage Account
 
-Select **Manage Account** at the bottom of the side menu to manage your own profile and password.
+Select your initials at the bottom of the left rail, then **Manage Account**. It has **Profile**, **Security**, and **Preferences** sections.
 
 ## Edit your profile
 

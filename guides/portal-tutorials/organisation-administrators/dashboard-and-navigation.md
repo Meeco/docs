@@ -1,15 +1,14 @@
 # Dashboard and Navigation
 
-After you sign in you land on the organisation dashboard. Its tiles open each section of the Portal. The side menu holds the same sections.
+After you sign in you land on the organisation dashboard. The left rail holds every area of the Portal. Select an icon to open that area's sub-menu.
 
-| Menu | What you do there |
+| Rail | What you do there |
 | --- | --- |
-| **Dashboard** | Open a section from its tile. |
-| **Devtools** › **Applications** | Create API applications. See [Applications](applications.md). |
-| **Devtools** › **Documentation**, **Helpdesk** | Open these docs or contact the SVX Helpdesk. |
-| **Manage Organization** › **Administrators** | Manage Organisation Administrators. See [Manage Organisation Administrators](manage-organisation-administrators.md). |
-| **Manage Organization** › **Account settings** | Change the organisation's details. See [Manage Organisation](manage-organisation.md). |
-| **Manage Account** (bottom of the menu) | Edit your profile and password. See [Manage Account](manage-account.md). |
+| **Dashboard** | See the overview, and open the documentation and the SVX Helpdesk. |
+| **Applications** | Create API applications, and deploy or open the Organisation Wallet. See [Applications](applications.md). |
+| **Manage Organization** (gear icon) | Manage Organisation Administrators and organisation settings. See [Manage Organisation Administrators](manage-organisation-administrators.md) and [Manage Organisation](manage-organisation.md). |
+| **Documentation**, **Helpdesk** (bottom of the rail) | Open these docs or contact the SVX Helpdesk. |
+| Your initials (bottom of the rail) | Open the account menu: **Manage Account**, switch context, and **Logout**. See [Manage Account](manage-account.md). |
 
 Credentials and verifications are not in the Portal. Use the [Wallet Dashboard](../../wallet-dashboard-tutorials/README.md).
 
@@ -19,12 +18,12 @@ Credentials and verifications are not in the Portal. Use the [Wallet Dashboard](
 
 If you administer more than one organisation or tenancy:
 
-1. Select the arrow beside your name at the bottom of the side menu.
+1. Select your initials at the bottom of the left rail.
 2. Select the switch option, then the organisation or tenancy you want.
 
 ## Log out
 
 > 🎬 **Video OA-40 · Log out of the Portal.** Coming soon.
 
-1. Select the arrow beside your name at the bottom of the side menu.
+1. Select your initials at the bottom of the left rail.
 2. Select **Logout**.
