@@ -35,13 +35,14 @@
     * [Manage Organisation](guides/portal-tutorials/organisation-administrators/manage-organisation.md)
     * [Manage Organisation Administrators](guides/portal-tutorials/organisation-administrators/manage-organisation-administrators.md)
     * [Applications](guides/portal-tutorials/organisation-administrators/applications.md)
-* [Wallet Dashboard Tutorials](guides/wallet-dashboard-tutorials/README.md)
-  * [Sign In and Navigation](guides/wallet-dashboard-tutorials/sign-in-and-navigation.md)
-  * [Set Up Credentials](guides/wallet-dashboard-tutorials/set-up-credentials.md)
-  * [Set Up Verification](guides/wallet-dashboard-tutorials/set-up-verification.md)
-  * [Test Issue and Verify](guides/wallet-dashboard-tutorials/test-issue-and-verify.md)
-  * [Track Credentials and Verifications](guides/wallet-dashboard-tutorials/track-credentials-and-verifications.md)
-  * [Administration](guides/wallet-dashboard-tutorials/administration.md)
+* [Wallet Tutorials](guides/wallet-tutorials/README.md)
+  * [Wallet Set Up](guides/wallet-tutorials/wallet-set-up.md)
+  * [Provider Registration](guides/wallet-tutorials/provider-registration.md)
+  * [Organisation Configuration](guides/wallet-tutorials/organisation-configuration.md)
+  * [Credentials](guides/wallet-tutorials/credentials.md)
+  * [Requests](guides/wallet-tutorials/requests.md)
+  * [Security](guides/wallet-tutorials/security.md)
+  * [Wallet Recovery](guides/wallet-tutorials/wallet-recovery.md)
 
 ## Concepts
 
