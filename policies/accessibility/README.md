@@ -16,17 +16,16 @@ As well as meeting WCAG 2.2 Level AA, both consoles provide:
 
 ## Supported browsers
 
-| | Browser | Supported versions |
-| :---: | --- | --- |
-| <img src="/.gitbook/assets/browser-edge.svg" alt="Microsoft Edge logo" width="32"> | Microsoft Edge | Current and previous stable release |
-| <img src="/.gitbook/assets/browser-chrome.svg" alt="Google Chrome logo" width="32"> | Google Chrome | Current and previous stable release |
+The consoles support the current and previous stable releases of these browsers on Windows versions that Microsoft supports with security updates.
 
-- **Operating systems.** Every Windows desktop version that Microsoft currently supports with security updates, including Windows 11 and Windows 10 under Extended Security Updates. When Microsoft ends support for a version, so do we.
-- **Release cadence.** Edge and Chrome ship a new stable release about every four weeks. Supporting the current and previous releases covers roughly the last eight weeks of releases, which matches managed enterprise update rings.
-- **How we check it.** Automated end-to-end tests run on Chromium, the engine shared by Edge and Chrome. Before each release, the core administrator tasks are checked by hand in the current Edge and Chrome on Windows 11.
-- **Defects.** A fault that occurs only in a supported browser is treated as a product defect with the same priority as any other.
-- **Other browsers.** Other browsers, including Firefox and Safari, may work but are not tested. Internet Explorer and the legacy (pre-Chromium) Edge are not supported.
-- **Settings needed.** JavaScript and cookies enabled for the console's domain. Passkey sign-in uses Windows Hello or a security key through the browser's WebAuthn support.
+| | Browser |
+| :---: | --- |
+| <img src="/.gitbook/assets/browser-edge.svg" alt="Microsoft Edge logo" width="32"> | Microsoft Edge |
+| <img src="/.gitbook/assets/browser-chrome.svg" alt="Google Chrome logo" width="32"> | Google Chrome |
+
+Other browsers, such as Firefox and Safari, may work but are not tested. Internet Explorer and the legacy (pre-Chromium) Edge are not supported.
+
+You need JavaScript and cookies turned on. Passkey sign-in uses Windows Hello or a security key.
 
 ## User guides
 
