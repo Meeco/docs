@@ -160,4 +160,3 @@
 * [Privacy](policies/privacy.md)
 * [Developer Policy](policies/developer-policy.md)
 * [Accessibility](policies/accessibility/README.md)
-  * [Supported Browsers](policies/accessibility/supported-browsers.md)

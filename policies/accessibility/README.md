@@ -8,26 +8,25 @@ Both consoles are designed to conform with the Australian ICT accessibility stan
 
 ## Accessibility features
 
-Both consoles provide:
+As well as meeting WCAG 2.2 Level AA, both consoles provide:
 
-- Full keyboard operation, with a **Skip to main content** link, and focus that moves to the new page after navigation.
-- A language setting (English or Japanese) applied to every page, and a unique title for each page.
-- Text, focus, and control colours that meet the contrast minimums.
-- A name for every button, field, and image, so screen readers such as NVDA, JAWS, and Narrator announce them.
-- Pages that fit a 320 pixel width (400% zoom) with no sideways scrolling.
-- A warning before your sign-in session ends, with an option to stay signed in.
+- A language setting, English or Japanese, applied to every page.
 - No animation when the Windows **Animation effects** setting is off.
 - Sign-in that does not depend on biometrics. A passkey can use a PIN or a security key instead of a fingerprint or face, and the SVX Portal also accepts a password.
 
 ## Supported browsers
 
-The consoles support the current and previous stable releases of Microsoft Edge and Google Chrome on supported Windows desktop versions. See [Supported Browsers](supported-browsers.md).
+| | Browser | Supported versions |
+| :---: | --- | --- |
+| <img src="/.gitbook/assets/browser-edge.svg" alt="Microsoft Edge logo" width="32"> | Microsoft Edge | Current and previous stable release (N and N−1) |
+| <img src="/.gitbook/assets/browser-chrome.svg" alt="Google Chrome logo" width="32"> | Google Chrome | Current and previous stable release (N and N−1) |
 
-## How we keep it accessible
-
-- Automated accessibility scans check the console pages and sign-in pages before release.
-- We publish an Accessibility Conformance Report (VPAT 2.5 INT, with the EN 301 549 tables) for each console, and update it with each release that changes the console. Ask the SVX Helpdesk for a copy.
-- Release notes record accessibility changes.
+- **Operating systems.** Every Windows desktop version that Microsoft currently supports with security updates, including Windows 11 and Windows 10 under Extended Security Updates. When Microsoft ends support for a version, so do we.
+- **Release cadence.** Edge and Chrome ship a new stable release about every four weeks. Supporting N and N−1 covers roughly the last eight weeks of releases, which matches managed enterprise update rings.
+- **How we check it.** Automated end-to-end tests run on Chromium, the engine shared by Edge and Chrome. Before each release, the core administrator tasks are checked by hand in the current Edge and Chrome on Windows 11.
+- **Defects.** A fault that occurs only in a supported browser is treated as a product defect with the same priority as any other.
+- **Other browsers.** Other browsers, including Firefox and Safari, may work but are not tested. Internet Explorer and the legacy (pre-Chromium) Edge are not supported.
+- **Settings needed.** JavaScript and cookies enabled for the console's domain. Passkey sign-in uses Windows Hello or a security key through the browser's WebAuthn support.
 
 ## User guides
 
