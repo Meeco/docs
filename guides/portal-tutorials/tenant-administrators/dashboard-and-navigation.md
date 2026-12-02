@@ -1,17 +1,16 @@
 # Dashboard and Navigation
 
-After you sign in you land on the tenancy dashboard. Its tiles open each section of the Portal. The side menu holds the same sections.
+After you sign in you land on the tenancy dashboard. It walks you through setting up your tenancy, then shows recent activity and your organisations.
 
-| Menu | What you do there |
+The left rail holds every area of the Portal. Select an icon to open that area's sub-menu.
+
+| Rail | What you do there |
 | --- | --- |
-| **Dashboard** | Open a section from its tile. |
+| **Dashboard** | See the overview, and use the quick actions **Add Organization** and **Add Tenant Administrator**. |
 | **Organizations** | Manage organisations and their administrators. See [Manage Organisations](manage-organisations.md). |
-| **Devtools** › **Documentation**, **Helpdesk** | Open these docs or contact the SVX Helpdesk. |
-| **Manage Tenancy** › **Administrators** | Manage Tenant Administrators. See [Manage Tenant Administrators](manage-tenant-administrators.md). |
-| **Manage Tenancy** › **Account settings** | Change the tenant name and logo. See [Manage Tenancy](manage-tenancy.md). |
-| **Manage Account** (bottom of the menu) | Edit your profile and password. See [Manage Account](manage-account.md). |
-
-A shield icon in the toolbar marks private information that only administrators with the right permissions can see.
+| **Tenancy** (gear icon) | Manage Tenant Administrators and tenant settings. See [Manage Tenant Administrators](manage-tenant-administrators.md) and [Manage Tenancy](manage-tenancy.md). |
+| **Documentation**, **Helpdesk** (bottom of the rail) | Open these docs or contact the SVX Helpdesk. |
+| Your initials (bottom of the rail) | Open the account menu: **Manage Account**, switch context, and **Logout**. See [Manage Account](manage-account.md). |
 
 ## Switch context
 
@@ -19,7 +18,7 @@ A shield icon in the toolbar marks private information that only administrators 
 
 If you administer more than one tenancy or organisation:
 
-1. Select the arrow beside your name at the bottom of the side menu.
+1. Select your initials at the bottom of the left rail.
 2. Select the switch option, then the tenancy or organisation you want.
 
 Inside one of your organisations, select **Return to Tenant Dashboard** to go back.
@@ -28,5 +27,5 @@ Inside one of your organisations, select **Return to Tenant Dashboard** to go ba
 
 > 🎬 **Video TA-31 · Log out of the Portal.** Coming soon.
 
-1. Select the arrow beside your name at the bottom of the side menu.
+1. Select your initials at the bottom of the left rail.
 2. Select **Logout**.
