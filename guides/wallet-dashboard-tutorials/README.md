@@ -15,4 +15,4 @@ Developers can do the same work through the [Wallet API](../api-guides/wallet/RE
 | [Track Credentials and Verifications](track-credentials-and-verifications.md) | See what you issued and what wallets sent back. |
 | [Administration](administration.md) | Manage administrators, API keys, certificates, and settings. |
 
-Use a current version of Microsoft Edge or Google Chrome. See [Supported Browsers](../../policies/accessibility/supported-browsers.md) and [Accessibility](../../policies/accessibility/README.md).
+Use a current version of Microsoft Edge or Google Chrome. See [Supported browsers](../../policies/accessibility/README.md#supported-browsers).
