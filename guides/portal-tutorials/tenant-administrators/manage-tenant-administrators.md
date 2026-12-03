@@ -1,60 +1,77 @@
-## Add a Tenant Administrator to a Tenant
+# Manage Tenant Administrators
 
-All Tenant Administrators are able to invite new Administrators to join their Tenancy. To do this, navigate to _Manage Tenancy_ on the left-side menu of the SVX Portal and select _Administrators_.
+Tenant Administrators manage the whole tenancy: they create organisations, manage their administrators, and change the tenancy's settings. Only invite people who need that level of access. Someone who only runs one organisation should be an [Organisation Administrator](manage-organisation-administrators.md) instead.
 
-Select the _Add new administrator_ button. You will be presented with a form where you will need to enter the details of the new administrator:
-* First name
-* Surname
-* Email address
+Select **Tenancy** (the gear icon) in the left rail, then **Administrators**. The sub-menu splits administrators into three lists, with a count beside each:
 
-You will also have the option to include a message that will be delivered to the administrator via the automatically generated invitation email.
+- **Current**: people who have accepted their invitation and can sign in.
+- **Pending**: people who have been invited but have not accepted yet.
+- **Removed**: people whose access has been taken away. You can reinstate them.
 
-Once all required fields are complete select the _Add_ button and the Tenant Administrator will appear in the list of _Pending Administrators_.
+Each row's ⋯ menu holds the actions for that person.
 
-> **Note**
-> Once the invited administrator accepts the invitation to join the SVX Portal they will appear in the _Current Administrators_ list.
+## Add a Tenant Administrator
 
 <p align="center">
-<img align="center" src="/.gitbook/assets/TA_01_Add_a_Tenant_Administrator_to_a_Tenant.gif" alt="How to add a Tenant Administrator to a Tenant tutorial video." width="80%">
+<img src="/.gitbook/assets/TA_01_Add_a_Tenant_Administrator_to_a_Tenant.gif" alt="Video: add a Tenant Administrator to a Tenant." width="80%">
 </p>
 
-## Resend an invitation to join a Tenant
+Adding someone sends them an invitation email from _SVX Support_. They cannot do anything in the tenancy until they accept it. See [Onboard to a Tenancy](onboard-to-a-tenancy.md) for what they see.
 
-Tenant Administrators are able to resend invitations to invited administrators. To resend an invitation, navigate to _Manage Tenancy_ on the left-side menu of the SVX Portal and select _Administrators_. Select the _Pending Administrators_ tab and locate the invitee in the list. Select the horizontal ellipsis icon ⋯ alongside the invitee’s name to reveal menu options. Select _Resend invitation_ and the onboarding email will automatically be resent to the designated recipient.
+1. Select **Add Administrator**.
+2. Enter the person's **Given name**, **Family name**, and **Email address**. Use the email address they will sign in with.
+3. Optional: add a personal note in **Include a message**. It appears in the invitation email.
+4. Select **Send invitation**.
+
+The person appears in **Pending** until they accept, then moves to **Current**.
+
+## Resend an invitation
 
 <p align="center">
-<img align="center" src="/.gitbook/assets/TA_02_Resend_an_invitation_to_join_a_Tenant.gif" alt="How to resend an invitation to join a Tenant tutorial video." width="80%">
+<img src="/.gitbook/assets/TA_02_Resend_an_invitation_to_join_a_Tenant.gif" alt="Video: resend an invitation to join a Tenant." width="80%">
 </p>
 
-## View a Tenant Administrator’s details
+Resend the invitation if the person cannot find the email, for example because it went to a spam folder.
 
-To view the details of a Tenant Administrator within a Tenant, navigate to _Manage Tenancy_ on the left-side menu of the SVX Portal and select _Administrators_. Locate the administrator in one of the navigation tabs. Select the horizontal ellipsis icon ⋯ alongside the administrator’s name to reveal menu options. Select _View_. You will be presented with the following information:
-* Administrator ID
-* Given name
-* Family name
-* Email
-* Tenant name
-* Tenant ID
+1. Select **Pending**.
+2. Open the person's ⋯ menu and select **Resend invitation**.
+
+If you invited the wrong person or entered the wrong email address, select **Cancel and remove invitation** instead, then invite them again with the right details.
+
+## View a Tenant Administrator's details
 
 <p align="center">
-<img align="center" src="/.gitbook/assets/TA_03_View_a_Tenant_Administrators_details.gif" alt="How to view a Tenant Administrator's details tutorial video." width="80%">
+<img src="/.gitbook/assets/TA_03_View_a_Tenant_Administrators_details.gif" alt="Video: view a Tenant Administrator's details." width="80%">
 </p>
 
-## Remove a Tenant Administrator from a Tenant
+The details show the person's name, email address, and administrator ID, and the tenancy's name and ID. The administrator ID is useful when you contact the SVX Helpdesk about someone's account.
 
-To remove a Tenant Administrator from a Tenant, navigate to _Manage Tenancy_ on the left-side menu of the SVX Portal and select _Administrators_. Locate the administrator in either the _Current Administrators_ or the _Pending Administrators_ tabs. Select the horizontal ellipsis icon ⋯ alongside the administrator's name to reveal menu options. Select _Remove_ and confirm the removal of the administrator via the modal window. The administrator will be removed from the Tenant, and their name will be moved to the _Removed Administrators_ tab.
+1. Find the person under **Current**, **Pending**, or **Removed**.
+2. Open their ⋯ menu and select **View**.
 
-> **Note**
-> _Removing a Tenant Administrator:_ Once removed from a Tenant, the administrator will no longer be able to access the Tenant or its functions. Note that administrators can be reinstated if required.
+## Remove a Tenant Administrator
 
 <p align="center">
-<img align="center" src="/.gitbook/assets/TA_04_Remove_a_Tenant_Administrator_from_a_Tenant.gif" alt="How to remove a Tenant Administrator from a Tenant tutorial video." width="80%">
+<img src="/.gitbook/assets/TA_04_Remove_a_Tenant_Administrator_from_a_Tenant.gif" alt="Video: remove a Tenant Administrator from a Tenant." width="80%">
 </p>
 
-## Reinstate a Tenant Administrator to a Tenant
+Remove someone when they no longer need access, for example when they change roles or leave. Removing takes away their access to this tenancy only. It does not delete their SVX account or affect other tenancies and organisations they belong to.
 
-To reinstate a Tenant Administrator to a Tenant, navigate to _Manage Tenancy_ on the left-side menu of the SVX Portal and select _Administrators_. Select the _Archived Administrators_ tab and locate the administrator in the list. Select the horizontal ellipsis icon ⋯ alongside the administrator's name to reveal menu options. Select _Reinstate_ and confirm the reinstating of the administrator via the modal window. The administrator will be reinstated in the Tenant, and their name will be moved to the _Current Administrators_ tab.
+1. Under **Current**, open the person's ⋯ menu and select **Remove**.
+2. Select **Remove** to confirm.
+
+They can no longer sign in to the tenancy, and they move to **Removed**.
+
+## Reinstate a Tenant Administrator
 
 <p align="center">
-<img align="center" src="/.gitbook/assets/TA_05_Reinstate_a_Tenant_Administrator_to_a_Tenant.gif" alt="How to reinstate a Tenant Administrator to a Tenant tutorial video." width="80%">
+<img src="/.gitbook/assets/TA_05_Reinstate_a_Tenant_Administrator_to_a_Tenant.gif" alt="Video: reinstate a Tenant Administrator to a Tenant." width="80%">
 </p>
+
+Reinstating gives a removed administrator the same access they had before.
+
+1. Select **Removed**.
+2. Open the person's ⋯ menu and select **Reinstate**.
+3. Select **Reinstate** to confirm.
+
+They get an email to rejoin the Portal, and they move back to **Current**.

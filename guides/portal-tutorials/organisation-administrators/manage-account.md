@@ -1,43 +1,32 @@
-Within the _Manage Account_ section of the side menu footer, you can manage the following:
-- Profile details
-- Security (password management)
+# Manage Account
 
-## Profile details
-### View Profile details
-Organisation Administrators can view their profile details by navigating to _Manage Account_ on the left-side menu footer of the SVX Portal, and selecting the _Profile_ tab.
+Your account holds your own details, not the organisation's. Changes here apply to you in every organisation and tenancy you belong to.
 
-Here you will see your:
-- Given name
-- Family name
-- Email
-- User ID
+Select your initials at the bottom of the left rail, then **Manage Account**. It has three sections: **Profile**, **Security**, and **Preferences**.
 
-> **Note**
-> The _User ID_ is designated by the SVX Portal at the time the Administrator is created.
+## Edit your profile
 
-## Edit Profile details
-To edit your profile details, select the _Edit_ button on the _Profile_ page. The information will be presented as an editable form where you can update / change the following information:
-- Given name
-- Family name
+> 🎬 **Video OA-37 · View and edit your profile.** Coming soon.
 
-When complete, select _Save_ to save changes, or _Cancel_ to discard changes.
+Your profile holds the name other administrators see, for example in administrator lists and invitation emails.
 
-> **Note**
-> Your _email address_ and _User ID_ cannot be changed as they are tied together. At this point in time, an Administrator can only have one email address linked to their profile within SVX.
+1. On **Profile**, select **Edit profile**.
+2. Change your **Given name** or **Family name**.
+3. Select **Save**.
 
-<p align="center">
-<img align="center" src="/.gitbook/assets/OA_37_Manage_Account_Profile.gif" alt="How to view and edit an Administrator's profile details tutorial video." width="80%">
-</p>
+Your email address and user ID cannot be changed. Your email address is how you sign in, and SVX ties your account to it.
 
-## Security
-### Change your password
-Organisation Administrators can change their SVX password by navigating to _Manage Account_ on the left-side menu footer of the SVX Portal, and selecting the _Security_ tab. To change your password, you will need to enter the following information into the presented form:
-- Current password
-- New password
-- Confirm new password
+## Change your password
 
-When complete, select _Save_ to save changes, or _Cancel_ to discard changes.
+> 🎬 **Video OA-38 · Change your password.** Coming soon.
 
-<p align="center">
-<img align="center" src="/.gitbook/assets/OA_38_Manage_Account_Security.gif" alt="How to change an Administrator's password tutorial video." width="80%">
-</p>
+1. Select **Security**.
+2. Enter your **Current password**.
+3. Enter a **New password**, and enter it again in **Confirm new password**.
+4. Select **Save**.
+
+New passwords need at least 12 characters, an uppercase letter, a number, and a symbol. A checklist under the fields ticks off each rule as you type, and **Save** turns on once they are all met.
+
+## Set your preferences
+
+**Preferences** sets the Portal's language, date format, and table row density. They apply to the browser you are using, so you can set them differently on another computer.

@@ -1,41 +1,34 @@
-## Invitation emails
+# Onboard to a Tenancy
 
-Tenants are managed by Tenant Administrators. Tenant Administrators gain access to a Tenancy via an invitation email. The first Tenant Administrator to join a Tenancy will receive an invitation email from a Meeco Administrator. Subsequent Tenant Administrators can be invited by existing Tenant Administrators.
+You join a tenancy through an invitation email from _SVX Support_. A Meeco administrator invites a tenancy's first Tenant Administrator. After that, Tenant Administrators invite each other.
 
-To accept an invitation email, navigate to your email inbox. Locate the email sent from _SVX Support_ with the subject heading _Invite to join (Tenant name) Tenancy_.
+You have one SVX account, tied to your email address, no matter how many tenancies or organisations you join. The email you get depends on whether you already have that account.
 
-### First time invitation to the SVX Portal
-
-If this is your first invitation to join SVX, the email will contain:
-- The name of the person who invited you, and
-- Steps on how to access the SVX Portal. These steps include:
-  - Navigating to the registration URL
-  - Entering your temporary password
-  - Setting a new password
-
-After clicking on the registration URL, you will be presented with the SVX registration screen. Enter the temporary password that was provided to you, set your new password and accept Meeco’s [Privacy Policy](https://www.meeco.me/privacy-policy) and [Terms and Conditions](https://www.meeco.me/terms). Click _Next_ to log in. You will land on the Tenant selection screen. Click on your Tenant and you will land on the associated Dashboard.
+## First invitation to SVX
 
 <p align="center">
-<img align="center" src="/.gitbook/assets/TA_26_Onboard_To_A_Tenancy_New_User.gif" alt="How to onboard to a Tenancy as a new user tutorial video." width="80%">
+<img src="/.gitbook/assets/TA_26_Onboard_To_A_Tenancy_New_User.gif" alt="Video: onboard to a Tenancy as a new user." width="80%">
 </p>
 
-### Subsequent invitations to the SVX Portal
+Your first invitation includes a registration link and a temporary password. You use the temporary password once, to set your own.
 
-It is possible for a Tenant Administrator to be invited to join other Tenancies and / or Organisations. In this case, the SVX Portal will recognise the Tenant Administrator as an existing Portal user. All subsequent invitation emails will state: 
-- Which Tenant or Organisation you have been invited to join
-- The name of the person who invited you
-- A URL to access the SVX Portal, and
-- A reminder to use your existing login details
+1. Open the email **Invite to join _tenancy name_ Tenancy** and select **portal registration**.
+2. Enter the **Temporary Password** from the email.
+3. Enter a new **Password**, and enter it again in **Confirm password**. It needs at least 12 characters, an uppercase letter, a number, and a symbol.
+4. Select **I accept the Privacy Policy and Terms and conditions**, then select **Next**.
 
-After clicking on the _Portal Login_ URL, you will be presented with the SVX login screen. Enter your email address (as your username) and your password. Click _Log in_ to continue to the SVX Portal. You will land on the Tenant selection screen. Click on your Tenant or Organisation to navigate to the associated Dashboard.
+The tenancy dashboard opens.
 
-> **Note**
-> If you are joining an Organisation you will be asked to either set up or enter the Organisation's Passphrase. For more information, see the [Onboarding and Organisation Setup](../organisation-administrators/onboarding-and-organisation-setup.md) tutorial.
+## Invitation when you already use SVX
 
 <p align="center">
-<img align="center" src="/.gitbook/assets/TA_27_Onboard_To_A_Tenancy_Existing_User.gif" alt="How to onboard to a Tenancy as an existing user tutorial video." width="80%">
+<img src="/.gitbook/assets/TA_27_Onboard_To_A_Tenancy_Existing_User.gif" alt="Video: onboard to a Tenancy as an existing user." width="80%">
 </p>
 
-## Accessing the SVX Portal
+If you already have an SVX account, the email names the tenancy you have been invited to and asks you to sign in with your existing details. The new tenancy is added to the ones you can already reach.
 
-The SVX Portal can be accessed via: [https://portal-sandbox.securevalueexchange.com](https://portal-sandbox.securevalueexchange.com)
+1. Open the invitation email and select **portal login**.
+2. Enter your email address in **Username**, enter your **Password**, and select **Log in**.
+3. In the **Tenants** list, select the tenancy to open its dashboard.
+
+Forgot your password? Select **Forgotten password?** on the sign-in screen.

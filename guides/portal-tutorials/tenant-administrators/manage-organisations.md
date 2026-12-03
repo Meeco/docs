@@ -1,81 +1,74 @@
-## Add an Organisation to a Tenant
+# Manage Organisations
 
-Tenant Administrators can add Organisations to their Tenancy by navigating to _Organisations_ on the left-side menu of the SVX Portal. Select the _Add new organisation_ button. You will be presented with a form consisting of the following fields:
-* Organisation name
-* Organisation URL
-* Associated schemas (made available to Organisations)
-* Logo upload
+An organisation is a participant in your tenancy that issues credentials, verifies them, or both. Each one has its own administrators, its own applications, and, where your tenancy offers it, its own wallet.
 
-> **Note**
-> _Associated schemas:_ Credential schemas are created and managed through the [Wallet Dashboard](../../api-guides/wallet/configuration.md) or the [Wallet API](../../api-guides/credentials/credential-schemas.md). A Tenant Administrator can assign available schemas to Organisations.
+Select **Organizations** in the left rail. The sub-menu has two lists:
 
-Once all required fields are complete select the _Add_ button and the Organisation will appear in the list.
+- **All organizations**: organisations that are active.
+- **Archived**: organisations that have been switched off. You can reinstate them.
 
-> **Note**
-> The Tenant Administrator who creates the Organisation will automatically become the Organisation's first Administrator. This allows you to invite other Organisation Administrators to join. It also provides you with access to the Organisation's context by clicking on the Organisation's name in the list.
+Each row's ⋯ menu holds the actions for that organisation.
 
-> After entering the Organisation's context, you will be asked to set up the Organisation's [passphrase](/./concepts/terminology.md#passphrase). Meeco strongly advises that you do not set up the Organisation's [passphrase](/./concepts/terminology.md#passphrase). Instead, allow a known, invited member of the Organisation to set up the [passphrase](/./concepts/terminology.md#passphrase) when they first log in to the Portal. For more information, see the [Onboarding and Organisation Setup](../organisation-administrators/onboarding-and-organisation-setup.md) tutorial.
+## Create an Organisation
 
 <p align="center">
-<img align="center" src="/.gitbook/assets/TA_06_Create_an_Organisation.gif" alt="How to add an Organisation to a Tenant tutorial video." width="80%">
+<img src="/.gitbook/assets/TA_06_Create_an_Organisation.gif" alt="Video: create an Organisation." width="80%">
 </p>
 
-## View and edit an Organisation’s details
+The organisation's name, URL, and logo are shown to holders when they receive credentials from it, so use the name people know it by.
 
-To view the details of an Organisation within a Tenant, navigate to _Organisations_ on the left-side menu of the SVX Portal. Locate the Organisation in the list and select the horizontal ellipsis icon ⋯ alongside the Organisation’s name to reveal menu options. Select _View_. You will be presented with a _Details_ screen that lists the following information:
-* Organisation Name
-* Organisation URL
-* Organisation ID
-* Organisation DID
-* Associated Schema(s)
-* Logo
+1. Select **Add Organization**.
+2. Enter the **Organization name**.
+3. Optional: enter the **Organization URL**, usually the organisation's website.
+4. Optional: add a logo. Drop a JPG, PNG, or GIF on the **Logo** box, or select **browse files**. A square image works best.
+5. Select **Create organization**.
 
-To edit the Organisation’s details, select the _Edit_ button from the _Details_ page or select _Edit_ from the horizontal ellipsis icon ⋯ alongside the Organisation’s name. The information will be presented as an editable form where you can update / change the following information:
-* Organisation Name
-* Organisation URL
-* Associated Schema(s)
-* Logo
+Creating the organisation is step 1 of 2. Nobody can manage it until it has an administrator, so the confirmation offers **Invite administrator** straight away. You can also select **Open organization** to look at it, or **Add another** to create the next one. See [Manage Organisation Administrators](manage-organisation-administrators.md).
 
-When complete, select Update to save changes, or Cancel to discard changes.
-
-> **Note**
-> The Organisation’s _ID_ and _DID_ cannot be edited. These are system-generated identifiers that remain with the Organisation once it is created.
+## View and edit an Organisation
 
 <p align="center">
-<img align="center" src="/.gitbook/assets/TA_23_View_and_edit_Organisation.gif" alt="How to view and edit an Organisation tutorial video." width="80%">
+<img src="/.gitbook/assets/TA_23_View_and_edit_Organisation.gif" alt="Video: view and edit an Organisation." width="80%">
 </p>
+
+The details page shows the organisation's name, URL, ID, logo, the date it was created, whether its wallet is deployed, and how many administrators it has.
+
+1. Open the organisation's ⋯ menu and select **View details**.
+2. Select **Edit**.
+3. Change the name, URL, or logo.
+4. Select **Update**.
+
+The organisation ID cannot be changed. SVX creates it with the organisation, and developers use it to connect their systems.
 
 ## Archive an Organisation
 
-To archive an Organisation within a Tenant, navigate to _Organisations_ on the left-side menu of the SVX Portal. Locate the Organisation in the _Current Organisations_ list and select the horizontal ellipsis icon ⋯ alongside the Organisation’s name to reveal menu options. Select _Archive_ and confirm the archiving of the Organisation via the modal window. The Organisation will be removed from the Tenant, and will be moved to the _Removed Administrators_ tab.
-
-> **Note**
-> _Archiving an Organisation:_ Once removed from a Tenant, all associated Organisation Administrators will no longer be able to access the Organisation or its functions, this includes the management of:
-> * Credential Templates
-> * Credential issuance and revocation
-> * Verification Templates
-> * Request for Credentials
-> * Connection with End Users
-> * Applications
-> Note that Organisations can be reinstated if required and full functionality will be restored.
-
 <p align="center">
-<img align="center" src="/.gitbook/assets/TA_24_Archive_Organisation.gif" alt="How to archive an Organisation tutorial video." width="80%">
+<img src="/.gitbook/assets/TA_24_Archive_Organisation.gif" alt="Video: archive an Organisation." width="80%">
 </p>
+
+Archive an organisation when it should stop using SVX. Archiving switches off everything that belongs to it:
+
+- Its administrators lose access.
+- Its credential and verification templates, issued and revoked credentials, verification requests and responses, and connections are archived with it.
+
+Nothing is deleted. Because archiving has a wide effect, the Portal asks you to type a confirmation code first.
+
+1. Under **All organizations**, open the organisation's ⋯ menu and select **Archive**.
+2. Type the confirmation code shown in the dialog.
+3. Select **Confirm and archive**.
+
+The organisation moves to **Archived**.
 
 ## Reinstate an Organisation
 
-To reinstate an Organisation to a Tenant, navigate to _Organisations_ on the left-side menu of the SVX Portal. Locate the Organisation in the _Archived Organisations_ list and select the horizontal ellipsis icon ⋯ alongside the Organisation’s name to reveal menu options. Select _Reinstate_ and confirm the reinstating of the Organisation via the modal window. The Organisation will be reinstated to the Tenant, and will be moved to the _Current Administrators_ tab.
-
 <p align="center">
-<img align="center" src="/.gitbook/assets/TA_25_Reinstate_Organisation.gif" alt="How to reinstate an Organisation tutorial video." width="80%">
+<img src="/.gitbook/assets/TA_25_Reinstate_Organisation.gif" alt="Video: reinstate an Organisation." width="80%">
 </p>
 
-## View an Organisation from the Organisation's context
+Reinstating brings an archived organisation back exactly as it was.
 
-To view an Organisation within the Organisation's context you must first be an Administrator of the Organisation. While Tenant Administators can add themselves as Organisation Administrators, without an Organisation's [passphrase](/./concepts/terminology.md#passphrase) you will have limited access to the Organisation and its functionality within the Portal. To obtain full access to the Organisation, you will need to enter the Organisation's [passphrase](/./concepts/terminology.md#passphrase).
+1. Select **Archived**.
+2. Open the organisation's ⋯ menu and select **Reinstate**.
+3. Confirm.
 
-> **Note**
-> Meeco strongly advises that you first obtain consent from the Organisation to be added as an Administrator. After obtaining the Organisation's passphrase, you will be able to undertake actions on behalf of the Organisation.
-
-For more information, see the following tutorials: [Manage Organisation Administrators](manage-organisation-administrators.md) and [Onboarding and Organisation Setup](../organisation-administrators/onboarding-and-organisation-setup.md).
+Its templates, credentials, verification requests, and connections are restored, and its administrators get their access back. The organisation moves back to **All organizations**.

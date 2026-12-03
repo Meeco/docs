@@ -1,64 +1,59 @@
-## Introduction
+# Applications
 
-Applications leverage [OAuth2's client credentials grant](https://oauth.net/2/grant-types/client-credentials/), a protocol designed for machine-to-machine (M2M) authentication. In this setup, a client ID and client secret are used to authenticate and obtain an access token. This token, representing the specific application rather than a user, is then used to authorise the application to perform specific operations such as credential issuance, revocation and verification, and managing Organisation Administrators within the context of a particular Organisation. This approach enables secure and controlled access for services.
+An application lets one of your organisation's systems connect to SVX on its own, without a person signing in. Each application has a **client ID** and a **client secret**, which work like a username and password for that system. The system exchanges them for a short-lived access token (the OAuth 2.0 client credentials grant), then calls the [Platform API](../../../openapi-docs/svx-api/README.md) for your organisation.
+
+Applications connect to the Platform API, which manages your organisation and its administrators. To issue or verify credentials, a system needs an API key from the Wallet Dashboard instead. See [API Keys](../../wallet-dashboard-tutorials/administration/api-keys.md).
+
+Create a separate application for each system. That way you can see which system is which, and delete one without affecting the others.
+
+Select **Applications** in the left rail. Each row's ⋯ menu holds the actions for that application.
 
 ## Create an application
 
-Organisation Administrators can create a new application by navigating to _Devtools_ on the left-side menu of the SVX Portal, and selecting _Applications_. After selecting the _Create application_ button, you will be presented with a form. The form consists of the following fields:
-* Application name
-* Application description
+> 🎬 **Video OA-30 · Create an application.** Coming soon.
 
-> **Note**
-> _Application description:_ Enter a description so that users know what the application is and / or is used for.
+1. Select **Create application**.
+2. Enter a name that says which system will use it.
+3. Optional: enter a description. Everyone who manages the organisation's applications can see it.
+4. Select **Create application**.
 
-Once all required fields are complete select the _Create application_ button and the application will appear in a list with a designated Client ID.
-
-<div align="center">
-  <img src="/.gitbook/assets/OA_30_Create_application.gif" alt="How to create an application tutorial video." width="80%">
-</div>
+The application appears in the list with its client ID.
 
 ## View and edit an application
 
-Organisation Administrators can view applications by navigating to _Devtools_ on the left-side menu of the SVX Portal, and selecting _Applications_.
+> 🎬 **Video OA-31 · View and edit an application.** Coming soon.
 
-Locate the application in the list and select the horizontal ellipsis icon ⋯ alongside the application’s name to reveal menu options. Select _View_. You will be presented with the following information:
-* Application name
-* Application description
-* Domain
-* Client ID
-* Client secret
+The application's page holds everything a developer needs to connect the system: the **Client ID**, **Client Secret**, **IDP Login URL**, **Audience**, **Platform URL**, **Tenant ID**, and **Organization ID**.
 
-> **Note**
-> _Client ID:_ You can copy this information to your clipboard.
+1. Open the application's ⋯ menu and select **View**.
+2. Copy the values for your developers. The client secret is hidden until you select the eye icon.
+3. To change the name or description, select **Edit**, then **Update**.
 
-> **Note**
-> _Client secret:_ This field is hidden for security and privacy reasons. Click on the eye 👁 icon to reveal the entire secret.
-
-To edit the application’s details, select the _Edit_ button from the _View application_ page or select _Edit_ from the horizontal ellipsis icon ⋯ alongside the application’s name. The information will be presented as an editable form where you can update / change the following fields:
-* Application name
-* Application description
-
-When complete, select _Save_ to save changes, or _Cancel_ to discard changes.
-
-<div align="center">
-  <img src="/.gitbook/assets/OA_31_View_and_Edit_application.gif" alt="How to view and edit an application tutorial video." width="80%">
-</div>
-
-## Enable machine-2-machine authentication
-
-An Organisation Administrator can provide an application with authenticated access to SVX functionality. This allows the application to perform the following actions:
-* Create and archive credential templates
-* Issue and revoke credentials
-* Create and archive verification templates
-* Create verification requests and view verification responses
-* Create and cancel connections with end-users
-
-Once an application has been created, the Organisation Administrator can navigate to _Devtools_ on the left-side menu of the SVX Portal, select _Applications_, locate the application in the list and select the horizontal ellipsis icon ⋯ alongside the application’s name to reveal menu options. After selecting _View_ you will be able to copy the Client ID and Client Secret which you can use to provide your application authenticated access to the SVX Platform.
+Treat the client secret like a password. Share it only with the people who run the system, and never put it in email or chat in plain text.
 
 ## Delete an application
 
-To remove an application from your Organisation navigate to _Devtools_ on the left-side menu of the SVX Portal, and select _Applications_. Locate the application in the list and select the horizontal ellipsis icon ⋯ alongside the application’s name to reveal menu options. Select _Delete_ and confirm the deletion of the application via the modal window. The application will be permanently deleted from the Tenant, and will no longer appear in the list.
+> 🎬 **Video OA-32 · Delete an application.** Coming soon.
 
-<div align="center">
-  <img src="/.gitbook/assets/OA_32_Delete_application.gif" alt="How to delete an application tutorial video." width="80%">
-</div>
+Delete an application when its system is retired, or if its client secret may have leaked. The system stops working as soon as you delete it.
+
+1. Open the application's ⋯ menu and select **Delete**.
+2. Confirm.
+
+You cannot restore a deleted application. To reconnect the system, create a new application and give the developers its details.
+
+## Deploy the Organisation Wallet
+
+> 🎬 **Video OA-41 · Deploy the Organisation Wallet.** Coming soon.
+
+Where your tenancy offers it, you can deploy a wallet for your organisation straight from the Portal. The wallet is what issues and verifies your organisation's credentials. SVX sets it up for you in the background: it generates the wallet's keys and turns on the standard formats and protocols, such as mdoc and SD-JWT VC.
+
+1. Select **Applications**, then **Deploy Wallet** under **Quick actions**. You can also start from the dashboard.
+2. Select **Deploy wallet**.
+
+The wallet appears in your applications. It can take a few minutes to come online. Its page then shows:
+
+- The **Wallet URL**, which opens the wallet's landing screen. Share this link with holders.
+- The integration credentials your developers need to connect your systems to the wallet.
+
+From there, use the [Wallet Dashboard](../../wallet-dashboard-tutorials/README.md) to set up and issue credentials.
