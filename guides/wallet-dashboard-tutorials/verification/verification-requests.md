@@ -4,28 +4,33 @@ Each time you ask someone to share a credential, SVX creates a verification requ
 
 A request has one of three statuses:
 
-- **Pending**: the request was created but the wallet has not responded yet.
-- **Completed**: the wallet responded.
-- **Failed**: the request did not complete.
+- **Pending**: the wallet has not responded yet.
+- **Completed**: the wallet responded and the response passed verification.
+- **Failed**: the wallet responded, but the response failed verification.
 
 Each row's ⋯ menu holds the actions for that request.
 
 ## View a request and its result
 
-> 🎬 **Video WD-18 · View a verification request and its result.** Coming soon.
+<p align="center">
+<img src="/.gitbook/assets/WD-18-view-a-verification-request-and-its-result.gif" alt="How to view a verification request and its result tutorial video." width="80%">
+</p>
 
-A completed request is not the same as a passed check. Open the response to see the result.
+The status tells you whether the response passed when it arrived. Open the request to see each check and the claims that were shared.
 
-1. Open the request's ⋯ menu and select **View**.
-2. Check the **Request History** for each step, from **Request created** to **Response received**. Select **Refresh** if you are waiting for a response.
-3. Open the response. Its details show:
-   - whether it was **Verified** or **Verification Failed**, with the result of each check,
+1. Open the request's ⋯ menu and select **View**. The response details open in a side panel.
+2. Select **View details** to open the request's page.
+3. Check the **Request History** for each step, newest first, from **Request created** to **Response received**. If you are waiting for a response, select the refresh icon next to **Request History**.
+4. Select a response in the history. Its details show:
+   - whether it was **Verified** or **Verification Failed**, with a result for each credential (select a credential with problems to see them),
    - the **Received Claims** the wallet shared, and
-   - the full **JSON Response**, for developers.
+   - the full **JSON Response**, for developers. It shows every check, including failures that are not about one credential.
 
 ## Delete a request
 
-> 🎬 **Video WD-19 · Delete a verification request.** Coming soon.
+<p align="center">
+<img src="/.gitbook/assets/WD-19-delete-a-verification-request.gif" alt="How to delete a verification request tutorial video." width="80%">
+</p>
 
 1. Open the request's ⋯ menu and select **Delete**.
 2. Select **Delete** to confirm.
