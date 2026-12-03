@@ -160,3 +160,4 @@
 
 * [Privacy](policies/privacy.md)
 * [Developer Policy](policies/developer-policy.md)
+* [Accessibility](policies/accessibility/README.md)
