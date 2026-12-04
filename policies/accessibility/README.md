@@ -16,10 +16,8 @@ As well as meeting WCAG 2.2 Level AA, both consoles:
 
 The consoles support the current and previous stable releases of these browsers on Windows versions that Microsoft supports with security updates.
 
-| | Browser |
-| :---: | --- |
-| <img src="/.gitbook/assets/browser-edge.svg" alt="Microsoft Edge logo" width="32"> | Microsoft Edge |
-| <img src="/.gitbook/assets/browser-chrome.svg" alt="Google Chrome logo" width="32"> | Google Chrome |
+* ![Microsoft Edge logo](../../.gitbook/assets/browser-edge.svg) Microsoft Edge
+* ![Google Chrome logo](../../.gitbook/assets/browser-chrome.svg) Google Chrome
 
 Other browsers, such as Firefox and Safari, may work but are not tested. Internet Explorer and the legacy (pre-Chromium) Edge are not supported.
 
