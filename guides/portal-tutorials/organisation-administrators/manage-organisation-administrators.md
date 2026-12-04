@@ -12,7 +12,9 @@ Each row's ⋯ menu holds the actions for that person.
 
 ## Add an Organisation Administrator
 
-> 🎬 **Video OA-03 · Add an Organisation Administrator.** Coming soon.
+<p align="center">
+<img src="/.gitbook/assets/OA_03_Add_new_OA.gif" alt="Video: add an Organisation Administrator." width="80%">
+</p>
 
 Adding someone sends them an invitation email from _SVX Support_. They cannot do anything in the organisation until they accept it. See [Onboard to an Organisation](onboarding-and-organisation-setup.md) for what they see.
 
@@ -25,7 +27,9 @@ The person appears in **Pending** until they accept, then moves to **Current**.
 
 ## Resend an invitation
 
-> 🎬 **Video OA-04 · Resend an invitation to join the Organisation.** Coming soon.
+<p align="center">
+<img src="/.gitbook/assets/OA_04_Resend_invitation_to_join_Organisation.gif" alt="Video: resend an invitation to join the Organisation." width="80%">
+</p>
 
 Resend the invitation if the person cannot find the email, for example because it went to a spam folder.
 
@@ -36,16 +40,22 @@ If you invited the wrong person or entered the wrong email address, select **Can
 
 ## View an Organisation Administrator's details
 
-> 🎬 **Video OA-05 · View an Organisation Administrator's details.** Coming soon.
+<p align="center">
+<img src="/.gitbook/assets/OA_05_View_OAs_details.gif" alt="Video: view an Organisation Administrator's details." width="80%">
+</p>
 
-The details show the person's name, email address, and administrator ID. The administrator ID is useful when you contact the SVX Helpdesk about someone's account.
+The details show the person's name, email address, administrator ID, and the date they were added, along with the organisation's name and ID. The administrator ID is useful when you contact the SVX Helpdesk about someone's account.
 
 1. Find the person under **Current**, **Pending**, or **Removed**.
 2. Open their ⋯ menu and select **View**.
 
+For a current administrator, the details also have a **Remove Administrator** button.
+
 ## Remove an Organisation Administrator
 
-> 🎬 **Video OA-06 · Remove an Organisation Administrator.** Coming soon.
+<p align="center">
+<img src="/.gitbook/assets/OA_06_Remove_an_OA.gif" alt="Video: remove an Organisation Administrator." width="80%">
+</p>
 
 Remove someone when they no longer need access, for example when they change roles or leave. Removing takes away their access to this organisation only. It does not delete their SVX account or affect other organisations they belong to.
 
@@ -56,7 +66,9 @@ They move to **Removed**.
 
 ## Reinstate an Organisation Administrator
 
-> 🎬 **Video OA-07 · Reinstate an Organisation Administrator.** Coming soon.
+<p align="center">
+<img src="/.gitbook/assets/OA_07_Reinstate_an_OA.gif" alt="Video: reinstate an Organisation Administrator." width="80%">
+</p>
 
 Reinstating gives a removed administrator the same access they had before.
 
