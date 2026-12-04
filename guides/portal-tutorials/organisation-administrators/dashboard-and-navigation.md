@@ -24,8 +24,6 @@ The **Organization view** label at the top right shows that you are working insi
 
 ## Switch context
 
-> 🎬 **Video OA-39 · Switch context.** Coming soon.
-
 If you administer more than one organisation or tenancy, you work in one at a time. Switching changes which one the Portal shows.
 
 1. Select your initials at the bottom of the left rail.
@@ -33,8 +31,6 @@ If you administer more than one organisation or tenancy, you work in one at a ti
 3. Select **Tenants** or **Organizations** in the left rail, then select the one you want from the list.
 
 ## Log out
-
-> 🎬 **Video OA-40 · Log out of the Portal.** Coming soon.
 
 1. Select your initials at the bottom of the left rail.
 2. Select **Logout**.
