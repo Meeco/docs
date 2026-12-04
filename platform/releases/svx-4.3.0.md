@@ -1,6 +1,6 @@
 # SVX 4.3.0 Release Notes
 
-**Software Release Date:** TBD
+**Software Release Date:** 4 November 2026
 
 **Summary:**
 
