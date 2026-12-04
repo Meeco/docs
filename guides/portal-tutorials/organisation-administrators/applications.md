@@ -10,8 +10,6 @@ Select **Applications** in the left rail. Each row's ⋯ menu holds the actions 
 
 ## Create an application
 
-> 🎬 **Video OA-30 · Create an application.** Coming soon.
-
 1. Select **Create application**.
 2. Enter a name that says which system will use it.
 3. Optional: enter a description. Everyone who manages the organisation's applications can see it.
@@ -20,8 +18,6 @@ Select **Applications** in the left rail. Each row's ⋯ menu holds the actions 
 The application appears in the list with its client ID.
 
 ## View and edit an application
-
-> 🎬 **Video OA-31 · View and edit an application.** Coming soon.
 
 The application's page holds everything a developer needs to connect the system: the **Client ID**, **Client Secret**, **IDP Login URL**, **Audience**, **Platform URL**, **Tenant ID**, and **Organization ID**.
 
@@ -33,8 +29,6 @@ Treat the client secret like a password. Share it only with the people who run t
 
 ## Delete an application
 
-> 🎬 **Video OA-32 · Delete an application.** Coming soon.
-
 Delete an application when its system is retired, or if its client secret may have leaked. The system stops working as soon as you delete it.
 
 1. Open the application's ⋯ menu and select **Delete**.
@@ -43,8 +37,6 @@ Delete an application when its system is retired, or if its client secret may ha
 You cannot restore a deleted application. To reconnect the system, create a new application and give the developers its details.
 
 ## Deploy the Organisation Wallet
-
-> 🎬 **Video OA-41 · Deploy the Organisation Wallet.** Coming soon.
 
 Where your tenancy offers it, you can deploy a wallet for your organisation straight from the Portal. The wallet is what issues and verifies your organisation's credentials. SVX sets it up for you in the background: it generates the wallet's keys and turns on the standard formats and protocols, such as mdoc and SD-JWT VC.
 
