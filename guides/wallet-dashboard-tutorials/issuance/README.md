@@ -13,6 +13,6 @@ The [catalog](../getting-started/quick-setup.md) creates both for standard crede
 | --- | --- |
 | [Credential Schemas](credential-schemas.md) | Create, edit, and delete the schemas that define a credential's claims. |
 | [Credential Templates](credential-templates.md) | Create, edit, and delete the templates you issue credentials from. |
-| [Issued Credentials](issued-credentials.md) | Find, view, and delete the credentials you have issued. |
+| [Issued Credentials](issued-credentials.md) | Find, view, revoke, and delete the credentials you have issued. |
 
 The Dashboard sets credentials up. Your own systems issue them to people through the Wallet API. See [Issue Credentials](../../api-guides/credentials/issue-credentials.md).

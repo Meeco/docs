@@ -21,9 +21,10 @@ Many credentials come in two **formats**. **IETF SD-JWT VC** works with no extra
 3. Choose a **Format**, for example **IETF SD-JWT VC**.
 4. Under **Install for**, select **Issuance**, **Verification**, or both. Choose **Issuance** if you will give this credential to people, and **Verification** if you will ask people to show it.
 5. If you chose **Verification**, keep ticked only the **Verification templates** you want, for example **Age over 18**. New presets start ticked.
-6. Select **Install**.
+6. Optional: change the name in **Name (optional)**. It names the schema, the credential template, and the verification templates, and starts as the catalog name. To install the same format a second time, give it a new name. Until you do, the install button reads **Name in use**.
+7. Select **Install**.
 
-The schema and templates appear under **Credentials**, where you can change them later. See [Issuance](../issuance/README.md) and [Verification](../verification/README.md).
+The **Credential Templates** page opens on the new template. The schema and templates appear under **Credentials**, where you can change them later. See [Issuance](../issuance/README.md) and [Verification](../verification/README.md).
 
 ## Issue a test credential
 
@@ -52,8 +53,8 @@ The Test Issue page doesn't change when the wallet accepts. To check, open **Cre
 Now ask the wallet app to show the credential back, the way a verifier would.
 
 1. Select **Test** › **Test Verify**.
-2. Choose a verification template you installed, for example **Photo ID – Age over 18**. Leave **Response mode** on **direct_post** for a wallet app that scans the QR code. **Request name** is optional and defaults to the template name.
+2. Choose a verification template you installed, for example **Photo ID – Age over 18**. Leave **Response mode** on **direct_post** for a wallet app that scans the QR code. **Request name** is optional and defaults to the template name. Leave **Include state parameter** on and **Redirect URI** blank.
 3. Select **Create verification request**.
 4. Scan the QR code with the wallet app, review what it asks for, and share the credential.
 
-The Test Verify page doesn't change when the wallet shares. In **Credentials** › **Verification Requests**, the request's status changes from **Pending** to **Completed**. See [View a request and its result](../verification/verification-requests.md#view-a-request-and-its-result).
+When the wallet shares, the page shows **Response received and verified.** Select **View the verification request** to see the result, or open **Credentials** › **Verification Requests**, where the request's status is **Completed**. See [View a request and its result](../verification/verification-requests.md#view-a-request-and-its-result).

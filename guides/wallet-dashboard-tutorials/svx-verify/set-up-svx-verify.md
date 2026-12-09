@@ -12,7 +12,7 @@ The form also needs your **Country code**, **Address line 1** and **Address line
 
 Select **Save** to save your changes. Once you have chosen a verification template, **Save & preview** saves and opens the SVX Verify page in a new tab so you can try it. The **Preview** beside the form updates as you type.
 
-These settings are stored in the **Verifier** settings namespace. Resetting it in **Administration** › **Settings** clears all of your SVX Verify setup. See [Settings](../administration/settings.md).
+These settings are stored in the **Verifier** settings namespace with your other verifier settings. Resetting that namespace in **Administration** › **Settings** clears all of your SVX Verify setup, and also resets the rest of the verifier configuration, such as the Reader CA. See [Settings](../administration/settings.md).
 
 ## Add your branding and legal links
 
