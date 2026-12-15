@@ -6,8 +6,6 @@ Select your initials at the bottom of the left rail, then **Manage Account**. It
 
 ## Edit your profile
 
-> 🎬 **Video OA-37 · View and edit your profile.** Coming soon.
-
 Your profile holds the name other administrators see, for example in administrator lists and invitation emails.
 
 1. On **Profile**, select **Edit profile**.
@@ -17,8 +15,6 @@ Your profile holds the name other administrators see, for example in administrat
 Your email address and user ID cannot be changed. Your email address is how you sign in, and SVX ties your account to it.
 
 ## Change your password
-
-> 🎬 **Video OA-38 · Change your password.** Coming soon.
 
 1. Select **Security**.
 2. Enter your **Current password**.
