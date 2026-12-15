@@ -24,10 +24,10 @@ Select **Administration** › **Webhook Deliveries**. The configured webhooks ar
 
 **Last error** shows why the latest attempt failed. For example, `http_503` means the receiving system answered with HTTP status 503.
 
-## Send a failed delivery again
+## Retry a failed webhook delivery
 
 <p align="center">
-<img src="/.gitbook/assets/WD-61-send-a-failed-delivery-again.gif" alt="How to send a failed delivery again tutorial video." width="80%">
+<img src="/.gitbook/assets/WD-61-retry-a-failed-webhook-delivery.gif" alt="How to retry a failed webhook delivery tutorial video." width="80%">
 </p>
 
 Fix the problem with the receiving system first, then send its failed deliveries again.

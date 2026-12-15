@@ -114,6 +114,8 @@ A key can have only one open request at a time. If it already has one, the form 
 
 When a CA outside your deployment must sign the certificate, the Dashboard creates a certificate signing request (CSR) for you to send to it.
 
+There is no separate request button. You start from **Issue certificate** and choose **External CA**, and the Dashboard creates the request instead of issuing the certificate straight away.
+
 1. Select **Keys & Certificates** › **Certificates**.
 2. Select **Issue certificate**.
 3. Choose the **Signing key**, and choose **External CA** as the **Certificate authority**.

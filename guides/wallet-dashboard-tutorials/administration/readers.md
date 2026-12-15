@@ -26,10 +26,10 @@ The reader appears on the **Readers** tab as **Active**. To connect another devi
 
 Each code connects one device, and the dialog counts down the time it stays valid. If it expires, select **Create new code**. To share the code another way, select **Copy QR code** or **Copy connection link**.
 
-## Rename or disconnect a reader
+## Rename and disconnect a reader
 
 <p align="center">
-<img src="/.gitbook/assets/WD-56-rename-or-disconnect-a-reader.gif" alt="How to rename or disconnect a reader tutorial video." width="80%">
+<img src="/.gitbook/assets/WD-56-rename-and-disconnect-a-reader.gif" alt="How to rename and disconnect a reader tutorial video." width="80%">
 </p>
 
 Rename a reader so staff can tell devices apart, for example by store and counter.
