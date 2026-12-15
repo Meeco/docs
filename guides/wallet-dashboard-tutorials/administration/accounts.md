@@ -7,6 +7,8 @@ Select **Administration** › **Accounts**. It has two tabs:
 - **Active**: administrators who have set up a passkey and can sign in. This tab is selected when the page opens.
 - **Pending**: invitations that have not been used yet.
 
+Each row shows the administrator's name and account ID. The [Audit Log](audit-log.md) and **Settings** identify administrators by this ID.
+
 ## Invite an administrator
 
 <p align="center">
@@ -20,7 +22,7 @@ An invitation is a one-time link. The new administrator opens it on their device
 3. Select **New invitation**.
 4. Select the copy icon beside **Invitation link**, send the link to the new administrator, then select **Done**.
 
-The invitation appears on the **Pending** tab. The link is shown only once, and it expires. Send it straight away, through a channel only that person can read. If it is lost or expires, revoke it and create a new one. See [Set up your passkey](../getting-started/sign-in-and-navigation.md#set-up-your-passkey) for what they do next.
+The invitation appears on the **Pending** tab. The link is shown only once, and it expires after 24 hours. The panel shows the exact time. Send it straight away, through a channel only that person can read. If it is lost or expires, revoke it and create a new one. See [Set up your passkey](../getting-started/sign-in-and-navigation.md#set-up-your-passkey) for what they do next.
 
 ## Revoke an invitation
 

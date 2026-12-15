@@ -10,7 +10,8 @@ The Wallet Dashboard is the admin console of an SVX Wallet deployment. It lives 
 | [Issuance](issuance/README.md) | Build your own credential schemas and templates, and manage issued credentials. |
 | [Verification](verification/README.md) | Build your own verification templates, and follow requests and results. |
 | [SVX Verify](svx-verify/README.md) | Set up the hosted identity verification flow for end users. |
-| [Administration](administration/README.md) | Manage administrators, API keys, keys and certificates, and settings. |
+| [Keys & Certificates](keys-and-certificates/README.md) | Manage signing keys, certificates, trust lists, certificate authorities and certificate requests. |
+| [Administration](administration/README.md) | Manage API keys, Readers, administrators, the audit log, webhook deliveries and settings. |
 
 Developers can do the same work through the [Wallet API](../api-guides/wallet/README.md).
 

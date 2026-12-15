@@ -23,7 +23,7 @@ The status tells you whether the response passed when it arrived. Open the reque
 3. Check the **Request History** for each step, newest first, from **Request created** to **Response received**. If you are waiting for a response, select the refresh icon next to **Request History**.
 4. Select a response in the history. Its details show:
    - whether it was **Verified** or **Verification Failed**, with a result for each credential (select a credential with problems to see them),
-   - the **Received Claims** the wallet shared, and
+   - the **Received Claims** the wallet shared, with each credential's type and issuer, and
    - the full **JSON Response**, for developers. It shows every check, including failures that are not about one credential.
 
 ## Delete a request
