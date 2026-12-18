@@ -53,6 +53,11 @@
     * [API Keys](guides/wallet-dashboard-tutorials/administration/api-keys.md)
     * [Keys and Certificates](guides/wallet-dashboard-tutorials/administration/keys-and-certificates.md)
     * [Settings](guides/wallet-dashboard-tutorials/administration/settings.md)
+* [SVX Reader](guides/svx-reader/README.md)
+  * [Setting up SVX Wallet](guides/svx-reader/setting-up-svx-wallet.md)
+  * [Connecting a Reader](guides/svx-reader/connecting-a-reader.md)
+  * [Operating the Reader](guides/svx-reader/operating-the-reader.md)
+  * [Templates, Certificates and Records](guides/svx-reader/managing-templates-and-certificates.md)
 
 ## Concepts
 
