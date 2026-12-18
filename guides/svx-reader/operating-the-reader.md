@@ -53,7 +53,7 @@ The reader keeps working without a network connection. While it is offline:
 - credentials are still checked against the trust anchors and requests the reader last downloaded, but revocation lists cannot be fetched, so verified results carry the *Revocation was not confirmed* warning;
 - completed records are queued and uploaded once a connection is available.
 
-The reader's own authentication certificates are short-lived. If it stays offline for long enough, the scan screen warns that its credentials are overdue for renewal and when they will stop working, and eventually that they have run out. Reconnect the reader to the network before that time.
+The reader renews its authentication certificate automatically when it is online. If it stays offline past the point the certificate was due for renewal, the scan screen warns that its credentials are overdue and when they will stop working, and eventually that they have run out. Reconnect the reader to the network before then. Before taking a reader offline for a long period, use **Renew certificate** under *Settings › Reader authentication* to start with a fresh certificate.
 
 ## Records
 
@@ -93,7 +93,7 @@ The same screen shows how many records are waiting to be sent.
 | Setting | Use |
 |---|---|
 | **Language** | The language of the reader's screens. Records uploaded to SVX Wallet stay in English. |
-| **Reader authentication** | How the reader signs its requests. Leave it on **Use a key certified by svx-wallet** so holders' wallets can see which organisation is asking (see [Reader authentication](managing-templates-and-certificates.md#reader-authentication)). |
+| **Reader authentication** | How the reader signs its requests. Leave it on **Use a key certified by svx-wallet** so holders' wallets can see which organisation is asking. Shows until when the current certificate is valid, with **Renew certificate** to get a new one now (see [Reader authentication](managing-templates-and-certificates.md#reader-authentication)). |
 | **Trusted issuers** | The IACA certificates and VICALs this reader trusts, as downloaded from SVX Wallet, with **Refresh from svx-wallet** to fetch them now. Certificates can also be imported manually. |
 | **Experimental features** | Turns off checks the reader normally insists on, for deployments whose issuers cannot yet pass them. Leave these off unless you have been asked to turn one on. |
 | **Error log** | Warnings and errors since the app started, with **Copy** and **Export** for support requests. Cleared when the app restarts. |

@@ -69,13 +69,16 @@ Operators can also import an IACA certificate or VICAL directly on the device; t
 
 ## Reader authentication
 
-When a reader asks a holder's wallet for data, it signs the request with a short-lived certificate issued by the Wallet's Reader CA (see [Setting up SVX Wallet](setting-up-svx-wallet.md#3-issue-the-reader-ca-certificate)). The holder's wallet uses that certificate to show the holder which organisation is asking, and may release more or less data depending on it.
+When a reader asks a holder's wallet for data, it signs the request with a certificate issued by the Wallet's Reader CA (see [Setting up SVX Wallet](setting-up-svx-wallet.md#3-issue-the-reader-ca-certificate)). The holder's wallet uses that certificate to show the holder which organisation is asking, and may release more or less data depending on it.
 
-- Readers renew their certificates automatically while they are online. Each lasts for the **Certificate lifetime (hours)** set under *Settings › Verifier › Reader certification*.
-- Certificates issued to readers are listed on the Reader CA's card under *Certificate Authorities › Issued*, where they can be revoked. Revocations are published on the Reader CA's CRL.
-- Before the Reader CA certificate expires, issue a new one. Holders' wallets must trust the new certificate before it replaces the old one.
+Each reader holds one certificate and uses it for every request:
 
-On the reader, *Settings › Reader authentication* should be set to **Use a key certified by svx-wallet**. **Don't use reader authentication** sends unsigned requests, which holders' wallets cannot attribute to your organisation.
+- **Renewal is automatic.** Once the certificate is two thirds of the way through its validity, the reader gets a new one the next time it is online, and keeps using the old one until the new one arrives. The validity is set by the server configuration (see [Choosing the certificate validity](setting-up-svx-wallet.md#choosing-the-certificate-validity)).
+- **Revocation.** Certificates issued to readers are listed on the Reader CA's card under *Certificate Authorities › Issued*, where they can be revoked. Revocations are published on the Reader CA's revocation list, and only wallets that check that list refuse a revoked certificate. A reader checks its own certificate against that list when it starts and every four hours, and gets a new certificate if it has been revoked.
+- **Disconnecting does not revoke.** Disconnecting a reader stops it renewing, but the certificate it holds stays valid until it expires. If a reader is lost or stolen, disconnect it **and** revoke its certificate.
+- **A new Reader CA certificate.** Before the Reader CA certificate expires, issue a new one. Holders' wallets must trust the new certificate before it replaces the old one. Readers notice the change on their next check and get a certificate from the new one.
+
+On the reader, *Settings › Reader authentication* should be set to **Use a key certified by svx-wallet**. **Don't use reader authentication** sends unsigned requests, which holders' wallets cannot attribute to your organisation. The same screen shows until when the current certificate is valid; **Renew certificate** gets a new one immediately, for example after a revocation or before a long period offline. If the renewal fails, the current certificate stays in use.
 
 ## Uploaded records
 

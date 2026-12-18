@@ -17,7 +17,8 @@ These settings are read at start-up, so the Wallet must be restarted after chang
 |---|---|---|
 | `verifier.enabled` | `true` | Registers the verifier endpoints the reader uses. |
 | `system.certificates.authorities.internal_ca.enabled` | `true` | Provisions `ReaderCAKey`, the key that signs reader certificates. |
-| `system.certificates.pki_base_url` | The public base URL of the Wallet | Required by the internal CA; used in the CRL and CA certificate addresses. |
+| `system.certificates.pki_base_url` | The public base URL of the Wallet's `/pki` endpoints | Required by the internal CA; used in the CRL and CA certificate addresses. |
+| `system.certificates.profiles.reader_auth.validity` | Optional. `default_days` (default 90) and `max_days` (default and ceiling 1187) | How long each reader certificate lasts. See [Choosing the certificate validity](#choosing-the-certificate-validity). |
 
 If the Wallet sits behind an API gateway, it must route the reader endpoints as follows:
 
@@ -25,7 +26,14 @@ If the Wallet sits behind an API gateway, it must route the reader endpoints as 
 |---|---|
 | `/devices/*` | Declared on the gateway. Connection and token exchange are unauthenticated; the device signs its own requests. |
 | `POST /verifier/reader/certify` | Authenticated |
-| `GET /verifier/reader/issuing-ca.pem`, `issuing-ca.der`, `crl` | Public, so holders' wallets can fetch them |
+| `GET /verifier/reader/issuing-ca.pem`, `issuing-ca.der` | Public, so holders' wallets can fetch the Reader CA certificate |
+| `GET {pki_base_url}/pki/ReaderCAKey/crl` | Public, so holders' wallets and readers can check for revoked reader certificates |
+
+### Choosing the certificate validity
+
+Each reader keeps one certificate and renews it automatically once it is two thirds of the way through its validity. A reader can therefore work offline for about a third of the validity before it must reach SVX Wallet again: about 30 days at the default of 90.
+
+A longer validity lets readers stay offline longer. A shorter one limits how long a lost reader can go on authenticating: disconnecting a reader stops its renewals but does not revoke the certificate it holds, and a revoked certificate is only refused by wallets that check the revocation list. See [Reader authentication](managing-templates-and-certificates.md#reader-authentication).
 
 ## 2. Turn on reader connection and certification
 
@@ -33,15 +41,14 @@ In the Wallet Dashboard, open *Administration › Settings* (see [Settings](../w
 
 1. Under **System › Reader devices**, turn on **Allow readers to connect**. While this is off, the `/devices` endpoints return 404 and no reader can connect.
 2. Under **Verifier › Reader certification**, turn on **Enable reader certification**.
-3. Optionally set **Certificate lifetime (hours)**. This is how long each reader certificate lasts (1–168, default 24). A reader that is offline for longer than this can no longer sign its requests, so choose it with your readers' longest expected time offline in mind.
-4. Save each namespace.
+3. Save each namespace.
 
 > **Note**
 > How long a connection code stays valid is not on the form. It is `system.devices.code_ttl_seconds` (default 86400, one day), which can be changed in the **JSON view** of the System namespace or with `PUT /system/settings/system`. That `PUT` replaces the whole namespace document, so read it first and send it back with only that key changed.
 
 ## 3. Issue the Reader CA certificate
 
-The Reader CA signs the short-lived certificates readers use to authenticate themselves to holders' wallets. `ReaderCAKey` is created automatically when the internal CA is enabled; it needs a CA certificate before it can sign anything.
+The Reader CA signs the certificates readers use to authenticate themselves to holders' wallets. `ReaderCAKey` is created automatically when the internal CA is enabled; it needs a CA certificate before it can sign anything.
 
 1. Open *Keys & Certificates › Certificate Authorities*. The `ReaderCAKey` card warns that it has no CA certificate.
 2. Select **Add a CA certificate**, or open *Certificates › Managed* and select **Issue certificate**.

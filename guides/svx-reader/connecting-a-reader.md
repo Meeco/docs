@@ -76,12 +76,12 @@ Each row's actions menu offers:
 |---|---|---|
 | **View** | Always | Shows the reader's details, including its key thumbprint. |
 | **Rename** | Active | Changes the name shown on the dashboard and on records. The reader picks it up the next time it checks for updates. |
-| **Disconnect** | Active | Stops the reader getting new access. Records it has not yet uploaded are lost. A token the reader already holds stays valid for up to 15 minutes. |
+| **Disconnect** | Active | Stops the reader getting new access. Records it has not yet uploaded are lost. A token the reader already holds stays valid for up to 15 minutes, and its reader certificate stays valid until it expires: for a lost or stolen device, also revoke the certificate (see [Reader authentication](managing-templates-and-certificates.md#reader-authentication)). |
 | **Delete** | Disconnected | Removes the reader from the list. Its verification requests are kept but no longer show its name. |
 
 A disconnected reader cannot be reconnected. To use the device again, connect it with a new code; it registers as a new reader.
 
-Operators can also disconnect from the device, under *Settings › Reader connection › Disconnect*. Records not yet uploaded are kept on the device in that case.
+Operators can also disconnect from the device, under *Settings › Reader connection › Disconnect*. Records not yet uploaded are kept on the device in that case, and the reader's certificate is deleted from it.
 
 > **Note**
 > Before disconnecting a reader, check on the device that *Settings › Transaction records* shows no records waiting to be sent.

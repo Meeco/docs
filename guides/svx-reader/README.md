@@ -8,7 +8,7 @@ A reader works on behalf of one SVX Wallet. The Wallet supplies everything the r
 |---|---|
 | **Requests**: the Device Request verification templates the reader can make | **Verification records**: every completed verification, uploaded as a verification request |
 | **Trust anchors**: the IACA certificates of the issuers the reader trusts | |
-| **Reader certificates**: short-lived certificates that let holders' wallets see which organisation is asking | |
+| **Reader certificates**: the certificate each reader signs its requests with, so holders' wallets can see which organisation is asking | |
 
 ## How the pieces fit
 
